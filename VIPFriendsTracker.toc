@@ -1,0 +1,9 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: VIP friends tracker
+## Notes: Tracks watched friends with movable character portraits and alerts when they are online outside your group.
+## Author: You
+## Version: 1.0.0
+## SavedVariables: GroupPingDB
+
+VIPFriendsTracker.lua
